@@ -1,5 +1,5 @@
 // Typing Effect
-const roles = ["Full Stack Developer", "Web Designer", "Problem Solver"];
+const roles = ["Java Full Stack Developer", "Spring Boot Backend Developer", "DSA Problem Solver", "SQL & Database Enthusiasts"];
 let i = 0, j = 0;
 const typingSpan = document.querySelector(".typing");
 

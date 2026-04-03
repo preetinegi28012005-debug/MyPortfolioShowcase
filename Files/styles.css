@@ -142,7 +142,7 @@ body {
     justify-content: flex-start;
     gap: 15px;
     padding: 0 50px 60px;
-    height: 300px;
+    height: 420px;
     margin-bottom: 100px;
 }
 
@@ -544,7 +544,7 @@ p.sub-title {
   display: flex;
   justify-content: center;
   align-items: center;
-  flex: 2;
+  flex: 1;
   width: 100%;
   box-sizing: border-box;
 }
@@ -1104,3 +1104,5 @@ footer p{
   object-fit: cover;
   border-radius: 1px;
 }
+
+
